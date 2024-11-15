@@ -4,5 +4,5 @@ This Wiki documents the ongoing open source project of creating visualizations f
 
 
 ## Workshop Protocols
-- 14/11/2024 [Presentation and feedback round](./24-11-14_DARG) for a first draft of Visual CA Concepts at a [DARG](https://darg.lboro.ac.uk/) data session of the Loughborough University.
+- [[14/11/2024 Presentation and feedback round|241114_DARG]]  for a first draft of Visual CA Concepts at a [DARG](https://darg.lboro.ac.uk/) data session of the Loughborough University.
 
